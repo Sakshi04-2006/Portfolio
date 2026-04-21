@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        content="Personal portfolio website of Sakshi Vaibhav Salunkhe, a Computer Engineering student passionate about Android development and UI/UX design."
+    >
+    <title>Sakshi Vaibhav Salunkhe | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+        rel="stylesheet"
+    >
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer"
+    >
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="light">
+    <!-- Sticky header and main navigation -->
+    <header class="site-header" id="top">
+        <div class="container nav-shell">
+            <a class="brand" href="#home" aria-label="Go to home section">
+                <span class="brand-mark">SV</span>
+                <span class="brand-text">Sakshi</span>
+            </a>
+
+            <nav class="site-nav" aria-label="Primary navigation">
+                <button
+                    class="menu-toggle"
+                    id="menu-toggle"
+                    aria-expanded="false"
+                    aria-controls="nav-links"
+                    aria-label="Open navigation menu"
+                >
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero section -->
+        <section class="hero section" id="home">
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <p class="eyebrow">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Sangli, Maharashtra, India
+                    </p>
+                    <h1>Sakshi Vaibhav Salunkhe</h1>
+                    <p class="hero-subtitle">
+                        Computer Engineering student crafting meaningful digital experiences through
+                        <span class="typing-text" id="typing-text" aria-live="polite"></span>
+                    </p>
+                    <p class="hero-description">
+                        I enjoy blending logic, creativity, and user-centered thinking to build applications
+                        that solve real problems and make technology more approachable.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#projects">View Projects</a>
+                        <a class="btn btn-secondary" href="#contact">Contact Me</a>
+                    </div>
+
+                    <div class="hero-highlights">
+                        <div class="highlight-card">
+                            <strong>91.20%</strong>
+                            <span>Diploma in Computer Science</span>
+                        </div>
+                        <div class="highlight-card">
+                            <strong>2028</strong>
+                            <span>B.Tech Expected Graduation</span>
+                        </div>
+                        <div class="highlight-card">
+                            <strong>Android + UI/UX</strong>
+                            <span>Focused on practical product building</span>
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="hero-panel reveal" aria-label="Profile overview">
+                    <div class="profile-card">
+                        <div class="profile-visual">
+                            <div class="profile-frame">
+    				<div class="profile-avatar">
+        				<img src="profile.jpeg" alt="Sakshi Profile">
+    				</div>
+    				<div class="profile-ring ring-one"></div>
+    				<div class="profile-ring ring-two"></div>
+			      </div>
+                            <div class="profile-intro">
+                                <p class="profile-name">Sakshi Vaibhav Salunkhe</p>
+                                <p class="profile-role">Computer Engineering Student</p>
+                            </div>
+                        </div>
+
+                        <div class="profile-top">
+                            <span class="profile-badge">Open to Learning &amp; Collaboration</span>
+                            <h2>Building with purpose</h2>
+                            <p>
+                                From Android development to user interface design, I aim to create
+                                polished, intuitive, and impactful applications.
+                            </p>
+                        </div>
+
+                        <div class="profile-metrics">
+                            <article>
+                                <i class="fa-solid fa-mobile-screen-button"></i>
+                                <div>
+                                    <h3>Mobile First</h3>
+                                    <p>Android app development with user-focused flows</p>
+                                </div>
+                            </article>
+                            <article>
+                                <i class="fa-solid fa-pen-ruler"></i>
+                                <div>
+                                    <h3>Design Mindset</h3>
+                                    <p>Wireframing, prototyping, and clean interface thinking</p>
+                                </div>
+                            </article>
+                            <article>
+                                <i class="fa-solid fa-code"></i>
+                                <div>
+                                    <h3>Core Strength</h3>
+                                    <p>Strong fundamentals in OOP and data structures</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- About section -->
+        <section class="section" id="about">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">About Me</p>
+                    <h2>A learner who enjoys turning ideas into useful products</h2>
+                </div>
+
+                <div class="about-grid">
+                    <article class="about-card reveal">
+                        <p>
+                            I am a Computer Engineering student and diploma holder with
+                            <strong>91.20%</strong>, currently pursuing my B.Tech with a strong interest in
+                            software development and thoughtful product design. My background includes
+                            experience in Android development and UI/UX design, where I enjoy creating
+                            applications that are both functional and easy to use.
+                        </p>
+                        <p>
+                            I am passionate about building impactful applications, learning new technologies,
+                            and collaborating on projects that solve meaningful problems. I value continuous
+                            improvement, teamwork, and the opportunity to grow through real-world development
+                            experiences.
+                        </p>
+                    </article>
+
+                    <article class="journey-card reveal">
+                        <h3>What drives me</h3>
+                        <ul class="journey-list">
+                            <li><i class="fa-solid fa-check"></i> Strong academic foundation in computer science</li>
+                            <li><i class="fa-solid fa-check"></i> Hands-on exposure to Android development workflows</li>
+                            <li><i class="fa-solid fa-check"></i> Interest in UI/UX that improves usability and clarity</li>
+                            <li><i class="fa-solid fa-check"></i> Focus on building practical, user-friendly solutions</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills section -->
+        <section class="section" id="skills">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">Skills</p>
+                    <h2>Technical strengths and collaborative abilities</h2>
+                </div>
+
+                <div class="skills-grid">
+                    <article class="skill-card reveal">
+                        <div class="skill-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3>Programming</h3>
+                        <p>Java, C, C++</p>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <div class="skill-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                        <h3>Mobile Development</h3>
+                        <p>Android Studio, Android SDK</p>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <div class="skill-icon"><i class="fa-solid fa-object-group"></i></div>
+                        <h3>UI/UX</h3>
+                        <p>Figma, Wireframing, Prototyping</p>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <div class="skill-icon"><i class="fa-solid fa-diagram-project"></i></div>
+                        <h3>Concepts</h3>
+                        <p>Data Structures, OOP</p>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <div class="skill-icon"><i class="fa-solid fa-people-group"></i></div>
+                        <h3>Soft Skills</h3>
+                        <p>Problem-solving, Teamwork</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience section -->
+        <section class="section" id="experience">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">Experience</p>
+                    <h2>Learning through collaboration and practical exposure</h2>
+                </div>
+
+                <article class="timeline-card reveal">
+                    <div class="timeline-dot" aria-hidden="true"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Siddham Innovation &amp; Business Incubation Center</h3>
+                                <p class="role">Intern</p>
+                            </div>
+                            <span class="timeline-date">June 2024 - July 2024</span>
+                        </div>
+
+                        <ul class="timeline-list">
+                            <li>Collaborated with team members in an innovation-focused environment and contributed to idea discussions and product development activities.</li>
+                            <li>Gained practical exposure to development workflows, problem-solving approaches, and the importance of building solutions around user needs.</li>
+                            <li>Strengthened technical understanding while learning from mentors, peers, and real project experiences.</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Education section -->
+        <section class="section" id="education">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">Education</p>
+                    <h2>Academic milestones shaping my engineering journey</h2>
+                </div>
+
+                <div class="education-grid">
+                    <article class="education-card reveal">
+                        <span class="edu-tag">Current</span>
+                        <h3>B.Tech in Computer Engineering</h3>
+                        <p>Currently pursuing undergraduate studies with an expected graduation year of <strong>2028</strong>.</p>
+                    </article>
+
+                    <article class="education-card reveal">
+                        <span class="edu-tag">Completed</span>
+                        <h3>Diploma in Computer Science</h3>
+                        <p>Completed diploma studies with an excellent academic performance of <strong>91.20%</strong>.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects section -->
+        <section class="section" id="projects">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">Projects</p>
+                    <h2>Practical work focused on useful digital experiences</h2>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card reveal">
+                        <div class="project-top">
+                            <span class="project-label">Android Project</span>
+                            <h3>JobSeeker Android App</h3>
+                            <p>
+                                A team-based Android application designed to simplify the job search process
+                                through organized posting, secure login, and application tracking.
+                            </p>
+                        </div>
+
+                        <div class="project-features">
+                            <span>Job Posting</span>
+                            <span>User Authentication</span>
+                            <span>Application Tracking</span>
+                            <span>Team Collaboration</span>
+                        </div>
+
+                        <ul class="project-points">
+                            <li>Developed features that support job discovery and application management.</li>
+                            <li>Worked in a team environment, improving communication and shared development practices.</li>
+                            <li>Focused on usability and structured app flow for a smoother user experience.</li>
+                        </ul>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-top">
+                            <span class="project-label">Fitness Tracking App</span>
+                            <h3>Left2Lift</h3>
+                            <p>
+                                Left2Lift is a smart and user-friendly fitness tracking application
+                                designed to help users monitor workouts, measure progress, and stay
+                                consistent with their fitness goals.
+                            </p>
+                        </div>
+
+                        <div class="project-features">
+                            <span>Workout Scheduling</span>
+                            <span>Exercise Tracking</span>
+                            <span>Performance Analysis</span>
+                            <span>Progress Monitoring</span>
+                        </div>
+
+                        <ul class="project-points">
+                            <li>Allows users to log daily exercises and maintain records of their lifts in a structured way.</li>
+                            <li>Provides progress tracking and performance insights to help users understand strength development over time.</li>
+                            <li>Focuses on simple navigation and an intuitive interface for both beginners and fitness enthusiasts.</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact section -->
+        <section class="section" id="contact">
+            <div class="container contact-grid">
+                <div class="contact-copy reveal">
+                    <div class="section-heading left-align">
+                        <p class="eyebrow">Contact</p>
+                        <h2>Let's connect and build something meaningful</h2>
+                    </div>
+
+                    <div class="contact-cards">
+                        <article class="contact-card">
+                            <i class="fa-solid fa-envelope"></i>
+                            <div>
+                                <h3>Email</h3>
+                                <a href="mailto:sakshivs0403@gmail.com">sakshivs0403@gmail.com</a>
+                            </div>
+                        </article>
+
+                        <article class="contact-card">
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <h3>Phone</h3>
+                                <p>Share your number in the form if you'd like a callback.</p>
+                            </div>
+                        </article>
+
+                        <article class="contact-card">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                            <div>
+                                <h3>LinkedIn</h3>
+                                <a
+                                    href="https://linkedin.com/in/sakshi-salunkhe0403"
+                                    target="_blank"
+                                    rel="noreferrer"
+                                >
+                                    linkedin.com/in/sakshi-salunkhe0403
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrap reveal">
+                    <form class="contact-form" id="contact-form" novalidate>
+                        <h3>Send a message</h3>
+                        <p>
+                            This browser-friendly form opens your default email app with a prepared
+                            message to <strong>sakshivs0403@gmail.com</strong>.
+                        </p>
+
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your full name">
+                            <small class="error-message"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="yourname@example.com">
+                            <small class="error-message"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Mobile Number (Optional)</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+91 87670 xxxxx">
+                            <small class="error-message"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="How can I help?">
+                            <small class="error-message"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Write your message here..."></textarea>
+                            <small class="error-message"></small>
+                        </div>
+
+                        <button class="btn btn-primary full-width" type="submit">Submit Message</button>
+                        <p class="form-status" id="form-status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Sakshi Vaibhav Salunkhe. All rights reserved.</p>
+            <a href="#home">Back to top</a>
+        </div>
+    </footer>
+
+    <button class="scroll-top" id="scroll-top" type="button" aria-label="Scroll to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
